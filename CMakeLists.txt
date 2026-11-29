@@ -92,6 +92,7 @@ install(TARGETS
 install(PROGRAMS
   scripts/cognitive_fsm_node.py
   scripts/fsm_grammar.py
+  scripts/voice_interface_node.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
